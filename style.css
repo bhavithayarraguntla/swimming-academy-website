@@ -377,6 +377,240 @@ body {
     color: #2563eb;
     font-weight: bold;
 }
+/* ==========================
+   PRICING SECTION
+========================== */
+
+.pricing {
+    padding: 80px 0;
+    background: linear-gradient(135deg, #eff6ff, #dbeafe);
+}
+
+.pricing .section-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.pricing .section-header h2 {
+    font-size: 2.5rem;
+    color: #1e3a8a;
+    margin-bottom: 15px;
+}
+
+.pricing .section-header p {
+    color: #64748b;
+    font-size: 1.1rem;
+}
+
+/* Pricing Grid */
+
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+/* Pricing Card */
+
+.price-card {
+    background: #fff;
+    border-radius: 22px;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    transition: all 0.4s ease;
+}
+
+.price-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 20px 40px rgba(37,99,235,0.2);
+}
+
+/* Pricing Images */
+
+.price-img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 16px;
+    margin-bottom: 20px;
+    transition: transform 0.6s ease;
+}
+
+.price-card:hover .price-img {
+    transform: scale(1.08);
+}
+
+/* Titles */
+
+.price-card h3 {
+    font-size: 1.5rem;
+    color: #1e3a8a;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+/* Price */
+
+.price-card h4 {
+    font-size: 2.5rem;
+    color: #2563eb;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.duration {
+    color: #6b7280;
+    margin-bottom: 20px;
+    font-size: 0.95rem;
+}
+
+/* Features */
+
+.price-card ul {
+    list-style: none;
+    margin-bottom: 25px;
+    padding: 0;
+}
+
+.price-card ul li {
+    padding: 8px 0;
+    color: #374151;
+    font-size: 0.95rem;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.price-card ul li:last-child {
+    border-bottom: none;
+}
+
+/* Enroll Button */
+
+.price-card .btn {
+    width: 100%;
+    padding: 14px;
+    border-radius: 50px;
+    border: none;
+    background: #2563eb;
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.price-card .btn:hover {
+    background: #1d4ed8;
+    transform: scale(1.03);
+}
+
+/* Most Popular Card */
+
+.featured-price {
+    border: 3px solid #2563eb;
+    transform: scale(1.03);
+}
+
+.featured-price:hover {
+    transform: scale(1.07);
+}
+
+.popular-tag {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: #2563eb;
+    color: white;
+    padding: 8px 18px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: bold;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+/* Premium Card */
+
+.premium-card {
+    border: 3px solid #facc15;
+    background: linear-gradient(
+        to bottom,
+        #ffffff,
+        #fff8db
+    );
+}
+
+.premium-tag {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: #facc15;
+    color: #1e3a8a;
+    padding: 8px 18px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: bold;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+/* Floating Animation */
+
+.price-card {
+    animation: fadeUp 0.8s ease;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+    .pricing {
+        padding: 60px 20px;
+    }
+
+    .pricing .section-header h2 {
+        font-size: 2rem;
+    }
+
+    .pricing-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .price-card {
+        padding: 18px;
+    }
+
+    .price-img {
+        height: 200px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .pricing .section-header h2 {
+        font-size: 1.8rem;
+    }
+
+    .price-card h4 {
+        font-size: 2rem;
+    }
+
+    .price-card h3 {
+        font-size: 1.3rem;
+    }
+}
 
 /* Certificates Section */
 .certificates {
@@ -768,6 +1002,61 @@ body {
     color: #bfdbfe;
     font-size: 0.9rem;
 }
+/* FAQ Section */
+.faq {
+    padding: 80px 0;
+    background: #f5f9ff;
+}
+
+.faq-container {
+    max-width: 900px;
+    margin: auto;
+}
+
+.faq-item {
+    background: #fff;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.faq-question {
+    padding: 20px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #1e3a8a;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.faq-question span {
+    font-size: 28px;
+    transition: 0.3s;
+}
+
+.faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease;
+    background: #eef5ff;
+}
+
+.faq-answer p {
+    padding: 20px;
+    color: #555;
+}
+
+/* Active FAQ */
+.faq-item.active .faq-answer {
+    max-height: 200px;
+}
+
+.faq-item.active .faq-question span {
+    transform: rotate(45deg);
+}
 
 /* Contact Section */
 .contact {
@@ -1060,5 +1349,241 @@ body {
     .certificates h2,
     .contact h2 {
         font-size: 2rem;
+    }
+}
+/* =========================
+   RESPONSIVE DESIGN FIX
+========================= */
+
+/* Tablet Devices */
+@media screen and (max-width: 1024px) {
+
+    .container {
+        width: 95%;
+        padding: 0 15px;
+    }
+
+    .hero-content,
+    .certificates-content,
+    .contact-content,
+    .coach-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 2.8rem;
+    }
+
+    .section-header h2,
+    .contact h2,
+    .certificates h2 {
+        font-size: 2.2rem;
+    }
+
+    .hero-image img,
+    .coach-image img {
+        width: 100%;
+        height: auto;
+    }
+
+    .programs-grid,
+    .gallery-grid,
+    .testimonials-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+}
+
+
+/* Mobile Devices */
+@media screen and (max-width: 768px) {
+
+    html,
+    body {
+        overflow-x: hidden;
+        width: 100%;
+    }
+
+    .container {
+        width: 100%;
+        padding: 0 15px;
+    }
+
+    /* Navbar */
+    .navbar {
+        padding: 12px 0;
+    }
+
+    .logo-text {
+        font-size: 20px;
+    }
+
+    .logo-img {
+        width: 50px;
+        height: 50px;
+    }
+
+    .nav-links {
+        width: 100%;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    /* Hero Section */
+    .hero {
+        padding-top: 120px;
+    }
+
+    .hero-content {
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+        line-height: 1.3;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+    }
+
+    .hero-image img {
+        width: 100%;
+        height: auto;
+    }
+
+    /* Stats Section */
+    .stats {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+    }
+
+    .stat-item {
+        width: 100%;
+        text-align: center;
+    }
+
+    /* Programs */
+    .programs-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    /* Coach Section */
+    .coach-content {
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .coach-image img {
+        width: 100%;
+        max-width: 350px;
+        height: auto;
+    }
+
+    .coach-stats {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    /* Certificates */
+    .certificates-content {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .certificate {
+        width: 100%;
+        overflow: hidden;
+    }
+
+    .certificate img {
+        width: 100%;
+        height: auto;
+    }
+
+    /* Gallery */
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-item img {
+        width: 100%;
+        height: auto;
+    }
+
+    /* Testimonials */
+    .testimonials-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Contact */
+    .contact-content {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .contact-buttons {
+        flex-direction: column;
+    }
+
+    .contact-buttons .btn {
+        width: 100%;
+    }
+
+    /* Footer */
+    .footer-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .social-links {
+        justify-content: center;
+    }
+}
+
+
+/* Small Mobile Devices */
+@media screen and (max-width: 480px) {
+
+    .hero h1 {
+        font-size: 1.7rem;
+    }
+
+    .section-header h2 {
+        font-size: 1.8rem;
+    }
+
+    .btn {
+        width: 100%;
+        font-size: 14px;
+        padding: 12px;
+    }
+
+    .stat-number {
+        font-size: 2.2rem;
+    }
+
+    .coach-card,
+    .program-card,
+    .testimonial-card {
+        width: 100%;
     }
 }
